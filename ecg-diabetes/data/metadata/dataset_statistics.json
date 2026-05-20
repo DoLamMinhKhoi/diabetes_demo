@@ -1,0 +1,7 @@
+{
+    "total_records": 1000,
+    "processed_records": 999,
+    "skipped_records": 1,
+    "diabetes_positive": 149,
+    "diabetes_negative": 850
+}
